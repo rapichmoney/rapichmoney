@@ -13,7 +13,7 @@
 <div align="center">
   <h2><a href="https://github.com/rapichmoney/Tunnelito">Tunnelito</a></h2>
   <p>VPN и маршруты приложений на Windows</p>
-  <a href="https://github.com/rapichmoney/Tunnelito"><img src="https://raw.githubusercontent.com/rapichmoney/Tunnelito/2e506953de8723cdab0fa76aa5c64480433f6538/docs/readme/tunnelito-live.gif" width="680" alt="Tunnelito в работе"></a>
+  <a href="https://github.com/rapichmoney/Tunnelito"><img src="https://raw.githubusercontent.com/rapichmoney/Tunnelito/main/docs/readme/tunnelito-live.gif" width="680" alt="Tunnelito в работе"></a>
   <p><a href="https://github.com/rapichmoney/Tunnelito/releases/latest"><img src="assets/readme/tunnelito-download-graphite.png" width="156" alt="Скачать Tunnelito"></a> &nbsp; <a href="https://github.com/rapichmoney/Tunnelito#star-button"><img src="assets/readme/tunnelito-star-graphite.png" width="156" alt="Поставить звезду Tunnelito"></a></p>
 </div>
 
