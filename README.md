@@ -7,7 +7,7 @@
 <div align="center">
   <h2><a href="https://github.com/rapichmoney/OSTROVOK">OSTROVOK</a></h2>
   <p>Музыка, тексты песен и уведомления на Windows</p>
-  <a href="https://github.com/rapichmoney/OSTROVOK"><img src="https://raw.githubusercontent.com/rapichmoney/OSTROVOK/7ad4e54/docs/media/expansion-save-me.gif" width="680" alt="OSTROVOK в работе"></a>
+  <a href="https://github.com/rapichmoney/OSTROVOK"><img src="https://raw.githubusercontent.com/rapichmoney/OSTROVOK/2295d90/docs/media/read-along-gta-vi.gif" width="680" alt="OSTROVOK: запуск GTA VI, подсветка слов Read Along и раскрытие плеера"></a>
   <p><a href="https://github.com/rapichmoney/OSTROVOK/releases/latest"><img src="assets/readme/ostrovok-download-graphite.png" width="156" alt="Скачать OSTROVOK"></a> &nbsp; <a href="https://github.com/rapichmoney/OSTROVOK#star-button"><img src="assets/readme/ostrovok-star-graphite.png" width="156" alt="Поставить звезду OSTROVOK"></a></p>
 </div>
 <div align="center">
