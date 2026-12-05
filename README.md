@@ -18,10 +18,10 @@
 </div>
 
 <div align="center">
-  <h2><a href="https://github.com/rapichmoney/YandexMusic-SongPatch">Яндекс Музыка · UNCENSORED</a></h2>
-  <p>Подмена песен в установленной Яндекс Музыке. Запуск одним EXE, автообновление и штатный плеер.</p>
-  <a href="https://github.com/rapichmoney/YandexMusic-SongPatch"><img src="https://raw.githubusercontent.com/rapichmoney/YandexMusic-SongPatch/main/docs/images/demo-preview.jpg" width="680" alt="Яндекс Музыка с UNCENSORED и текстом песни в OSTROVOK; данные профиля размыты"></a>
-  <p><a href="https://github.com/rapichmoney/YandexMusic-SongPatch/releases/latest/download/YandexMusic-UNCENSORED.exe">Скачать EXE</a> · <a href="https://github.com/rapichmoney/YandexMusic-SongPatch">Исходники</a> · <a href="https://github.com/rapichmoney/YandexMusic-SongPatch/releases/download/v0.1.3/UNCENSORED-OSTROVOK-demo.mp4">Видео работы</a></p>
+  <h2><a href="https://github.com/rapichmoney/NEZAPRESHAY">НЕЗАПРЕЩАЙ / NEZAPRESHAY / Yandex Music client</a></h2>
+  <p>Оригинальные версии и удалённые треки в Яндекс Музыке для Windows. Один EXE, штатный плеер, автообновление и поддержка OSTROVOK.</p>
+  <a href="https://github.com/rapichmoney/NEZAPRESHAY"><img src="https://raw.githubusercontent.com/rapichmoney/NEZAPRESHAY/main/docs/images/demo-preview.jpg" width="680" alt="Яндекс Музыка с НЕЗАПРЕЩАЙ и текстом песни в OSTROVOK; данные профиля размыты"></a>
+  <p><a href="https://github.com/rapichmoney/NEZAPRESHAY/releases/latest/download/NEZAPRESHAY.exe">Скачать EXE</a> · <a href="https://github.com/rapichmoney/NEZAPRESHAY">Исходники</a> · <a href="https://github.com/rapichmoney/NEZAPRESHAY/releases/download/v0.1.3/UNCENSORED-OSTROVOK-demo.mp4">Видео работы</a></p>
 </div>
 
 <p align="center"><a href="https://t.me/rapichmoney">Написать мне</a> · <a href="https://t.me/rapichlinkmoney">Telegram-канал</a></p>
